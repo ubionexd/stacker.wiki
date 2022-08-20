@@ -1,3 +1,6 @@
+If you want to compile stacker from its source code, you can easily do that.  
+To do that, make sure Rust is installed on your system (and all of its dependencies to build rust code), clone the repository, and build the executable.
+
 ### Android
 **To compile stacker to Android you will need:**
 - An Android phone
