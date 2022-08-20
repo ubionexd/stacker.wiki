@@ -1,5 +1,7 @@
 If you want to compile stacker from its source code, you can easily do that.  
-To do that, make sure Rust is installed on your system (and all of its dependencies to build rust code), clone the repository, and build the executable.
+To do that, make sure Rust is installed on your system (and all of its dependencies to build rust code), clone the repository, and build the executable.  
+
+If you need platform specific help, please look for it down below. If you can't find any for your platform, please [create an issue](https://github.com/ubionexd/stacker/issues/new).
 
 ### Android
 **To compile stacker to Android you will need:**
