@@ -1,2 +1,2 @@
-stacker and stacker wiki made by ubionexd  
-licensed under [The Unlicense](https://github.com/ubionexd/stacker/blob/main/LICENSE)
+Stacker and stacker wiki made by ubionexd  
+Licensed under [The Unlicense](https://github.com/ubionexd/stacker/blob/main/LICENSE)
