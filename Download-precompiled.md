@@ -8,7 +8,7 @@ You can get precompiled executables of stacker very easily from GitHub. In this 
 4. Wait for `stacker-windows.zip` to download.
 5. Unzip `stacker.exe` to any folder (unzipping to desktop is recommended)
 6. Right click on your desktop and select `Open in Terminal`
-7. You can use stacker by typing `./stacker`
+7. You can use stacker by typing `./stacker`, but only in that folder you are currently in.
 
 **Installing stacker on your system:**
 1. Move `stacker.exe` to any folder where it is going to stay while its installed (something like `Program Files/stacker`)
